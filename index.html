@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>HEX CODE: <span id="hex-code">#ffffff</span></h1>
+
+    <div class="color-box" id="box"></div>
+
+    <div class="buttons">
+        <button class="btn" onclick="changeColor('red')">RED</button>
+        <button class="btn" onclick="changeColor('white')">WHITE</button>
+        <button class="btn" onclick="changeColor('yellow')">YELLOW</button>
+        <button class="btn" onclick="changeColor('green')">GREEN</button>
+        <button class="btn" onclick="changeColor('blue')">BLUE</button>
+        <button class="btn" onclick="changeColor('black')">BLACK</button>
+        <button class="btn" onclick="changeColor('aqua')">AQUA</button>
+        <button class="btn" onclick="changeColor('purple')">PURPLE</button>
+        <button class="btn" onclick="changeColor('orange')">ORANGE</button>
+        <button class="btn" onclick="changeColor('pink')">PINK</button>
+        <button class="btn" onclick="changeColor('brown')">BROWN</button>
+        <button class="btn" onclick="changeColor('grey')">GREY</button>
+        <button class="btn" onclick="changeColor('lime')">LIME</button>
+        <button class="btn" onclick="changeColor('olive')">OLIVE</button>
+        <button class="btn" onclick="changeColor('teal')">TEAL</button>
+        <button class="btn" onclick="changeColor('fuchsia')">FUCHSIA</button>
+
+        <!-- NEW FEATURES -->
+        <button class="btn" onclick="randomColor()">RANDOM</button>
+        <button class="btn" onclick="copyHex()">COPY</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
